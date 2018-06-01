@@ -1,7 +1,7 @@
 ## Getting Started
 * [Getting Started ](https://github.com/evansastre/Srv_Ops)
 * [registry-windows-service](https://github.com/evansastre/Srv_Ops/wiki/registry-windows-service)
-* [1.3](https://)
+* [build-personal-blog](https://github.com/evansastre/Srv_Ops/wiki/Use-github-pages-build-personal-blog)
 * [1.4](http://)
 
 ## Selenium
