@@ -2,7 +2,7 @@
 `yum install mutt sendmail`
  
  
-`vim /etc/Muttrc ` 
+`vim /etc/Muttrc `   
 #find and config:   
 `set sendmail="/usr/sbin/senmail -oem -oi"`  
 #save and quit editor:  
