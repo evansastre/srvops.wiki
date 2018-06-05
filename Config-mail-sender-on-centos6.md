@@ -3,9 +3,9 @@ yum install mutt sendmail
  
  
 vim /etc/Muttrc
-# find and config:  
+#find and config:  
 set sendmail="/usr/sbin/senmail -oem -oi"
-# save and quit editor:
+#save and quit editor:
 !wq
  
  
