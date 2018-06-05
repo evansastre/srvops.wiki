@@ -2,7 +2,7 @@
 * [Getting Started ](https://github.com/evansastre/Srv_Ops)
 * [registry-windows-service](https://github.com/evansastre/Srv_Ops/wiki/registry-windows-service)
 * [build-personal-blog](https://github.com/evansastre/Srv_Ops/wiki/Use-github-pages-build-personal-blog)
-* [1.4](http://)
+* [config mail sender on centos](https://github.com/evansastre/Srv_Ops/wiki/Config-mail-sender-on-centos6)
 
 ## Selenium
 * [winServer+chrome+selenium](https://)
