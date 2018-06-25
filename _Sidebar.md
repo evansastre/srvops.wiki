@@ -1,5 +1,5 @@
 ## Getting Started
-* [Getting Started ](https://github.com/evansastre/Srv_Ops)
+* [Getting Started ](https://github.com/evansastre/srvops)
 * [registry-windows-service](https://github.com/evansastre/Srv_Ops/wiki/registry-windows-service)
 * [build-personal-blog](https://github.com/evansastre/Srv_Ops/wiki/Use-github-pages-build-personal-blog)
 * [config mail sender on centos](https://github.com/evansastre/Srv_Ops/wiki/Config-mail-sender-on-centos6)
